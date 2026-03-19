@@ -1,0 +1,6 @@
+tmp/
+
+# Keep generated deliverables if needed, but ignore common local clutter.
+.DS_Store
+Thumbs.db
+Desktop.ini
